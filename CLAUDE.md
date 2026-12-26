@@ -1,6 +1,6 @@
 # Arbeitsregeln Holger Grosser (QM-Dienstleistungen)
 
-Stand: 25.12.2026 · Quelle und Pflegeort: Doc „Arbeitsregeln Holger (CLAUDE.md)“ – https://claude.ai/artifact/C5hGmVeiuReQEgj8HdVpoZ
+Stand: 26.12.2026 · Quelle und Pflegeort: Doc „Arbeitsregeln Holger (CLAUDE.md)“ – https://claude.ai/artifact/C5hGmVeiuReQEgj8HdVpoZ
 Diese Datei ist eine Kopie. Änderungen werden im Doc gemacht und in alle Repos von holgergrosser-hub kopiert.
 
 ## Zweck
@@ -109,13 +109,14 @@ Gilt für alle Texte nach außen: Seiten, Clips, Social-Media-Beiträge, Mails, 
 | A8 | Online-Unterweisungen der QM-Guru Akademie sind kostenlos | Akademie-Seite | „alles kostenlos“ (KI-Trainings und Firmenanpassung sind kostenpflichtig) |
 | A9 | ca. 300 Kunden, Schwerpunkt 1–10 Mitarbeiter | CRM Super Master | genaue Kundenzahl, Kundennamen ohne Freigabe (siehe Referenzen) |
 | A10 | Beratung und Zertifizierungsaudit macht nie dieselbe Person: Die Dokumentation erstellt der Berater, das Audit führt ein anderer Auditor durch. | Freigabe Holger 06.12.2026 (Express) | „unabhängige Zertifizierungsstelle“, „akkreditiert“ |
+| A11 | Express: Ihr Aufwand: 3–4 Stunden plus Online-Audit (1–2 h) | Freigabe Holger 26.12.2026; Ablaufseite: Kickoff 2–3 h, Review ca. 1 h | „nur 3–4 Stunden“ ohne Hinweis auf das Audit, „garantiert“ |
 
 Regeln:
 
 - Zahlen immer als „über …“ oder „ca. …“, nie als Tageswert, der morgen falsch ist.
 - Kundennamen und Erfolgsstorys nur mit schriftlicher Freigabe (Referenzbereich).
 - Nicht akkreditierte Zertifizierung immer als solche benennen.
-- Prüfgate und Landingpage-QS prüfen gegen dieses Register (Nummer A1–A10 im Prüfprotokoll nennen).
+- Prüfgate und Landingpage-QS prüfen gegen dieses Register (Nummer A1–A11 im Prüfprotokoll nennen).
 
 ## Teil G – Sparregeln (Kosten senken)
 
